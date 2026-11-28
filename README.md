@@ -2,7 +2,7 @@
 
 A zombie survival game set in Denver after a lab outbreak. Play solo or online with friends on every platform.
 
-**Latest beta: 0.9.11** · Online server: **https://rebirth-game.duckdns.org**
+**Latest beta: 0.9.12** · Online server: **https://rebirth-game.duckdns.org**
 
 ## Play now in a browser (no install)
 Open **https://rebirth-game.duckdns.org** on any phone, PC, Mac, iPhone (Safari), Xbox (Edge) or tablet.
@@ -12,7 +12,7 @@ Controllers and TV mode switch on automatically.
 
 | Platform | File | How to install |
 |---|---|---|
-| **Android** | [Rebirth-0.9.11-beta.apk](beta-0.9.11/Rebirth-0.9.11-beta.apk?raw=1) | Open the file on your phone and allow "install unknown apps" if asked. |
+| **Android** | [Rebirth-0.9.12-beta.apk](beta-0.9.12/Rebirth-0.9.12-beta.apk?raw=1) | Open the file on your phone and allow "install unknown apps" if asked. |
 | **Windows PC** | [part 1](beta-0.9.11/Rebirth-0.9.11-win.7z.001?raw=1) + [part 2](beta-0.9.11/Rebirth-0.9.11-win.7z.002?raw=1) | Download both parts into the same folder, then open `.001` with [7-Zip](https://www.7-zip.org) (free) and extract. Run `Rebirth.exe`. |
 | **Linux / Steam Deck** | [part 1](beta-0.9.11/Rebirth-0.9.11-linux.tar.xz.001?raw=1) + [part 2](beta-0.9.11/Rebirth-0.9.11-linux.tar.xz.002?raw=1) | `cat Rebirth-0.9.11-linux.tar.xz.* \| tar -xJ`, then run `Rebirth-0.9.11-linux/rebirth` |
 | **iPhone / iPad** | [Rebirth-iOS-project.zip](beta-0.9.11/Rebirth-iOS-project.zip?raw=1) | Easiest: open the browser link in Safari, tap Share, then **Add to Home Screen**. The zip is the Xcode project for a later App Store / TestFlight build. |
@@ -29,6 +29,9 @@ play together.
 - **Phone:** joystick and on-screen buttons.
 - **PC:** WASD to move, mouse to aim (click the game to capture the mouse), left click to fire, wheel or Q to switch guns, E to interact.
 - **Controller:** Xbox, PlayStation and Nintendo layouts, each with its own button names.
+
+## What's new in 0.9.12
+- Fixed: sound breaking up away from the trader on phones. The sound engine is much lighter and switches to a simpler mode by itself if a device falls behind.
 
 ## What's new in 0.9.11
 - Sound everywhere: every zombie type sounds different, guns, reloads, melee, cars, explosions and footsteps, with horror music that rises as zombies notice you (Settings > Sound for volumes)
