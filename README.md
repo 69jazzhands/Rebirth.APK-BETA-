@@ -67,4 +67,3 @@ play together.
 - New graphics engine: animated characters, compressed textures, glowing lights and soft shadows
 - PC version ready for Steam (sign-in, friends, overlay invites) and Epic (launcher sign-in) once it's on those stores
 
-Older builds: `beta-0.7.1/` and `Rebirth-0.5.0-beta.apk`.
