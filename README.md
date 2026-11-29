@@ -2,7 +2,7 @@
 
 A zombie survival game set in Denver after a lab outbreak. Play solo or online with friends on every platform.
 
-**Latest beta: 0.12.1** · Online server: **https://rebirth-game.duckdns.org**
+**Latest beta: 0.13.0** · Online server: **https://rebirth-game.duckdns.org**
 
 ## Play now in a browser (no install)
 Open **https://rebirth-game.duckdns.org** on any phone, PC, Mac, iPhone (Safari), Xbox (Edge) or tablet.
@@ -12,7 +12,7 @@ Controllers and TV mode switch on automatically.
 
 | Platform | File | How to install |
 |---|---|---|
-| **Android** | [Rebirth-0.12.1-beta.apk](beta-0.12.1/Rebirth-0.12.1-beta.apk?raw=1) | Open the file on your phone and allow "install unknown apps" if asked. **Coming from 0.11.0 or older? Uninstall the old app first** (0.12.0 is signed with a new key, so it can't install over it). |
+| **Android** | [Rebirth-0.13.0-beta.apk](beta-0.13.0/Rebirth-0.13.0-beta.apk?raw=1) | Open the file on your phone and allow "install unknown apps" if asked. **Coming from 0.11.0 or older? Uninstall the old app first** (0.12.0 is signed with a new key, so it can't install over it). |
 | **Windows PC** | [part 1](beta-0.9.11/Rebirth-0.9.11-win.7z.001?raw=1) + [part 2](beta-0.9.11/Rebirth-0.9.11-win.7z.002?raw=1) | Download both parts into the same folder, then open `.001` with [7-Zip](https://www.7-zip.org) (free) and extract. Run `Rebirth.exe`. |
 | **Linux / Steam Deck** | [part 1](beta-0.9.11/Rebirth-0.9.11-linux.tar.xz.001?raw=1) + [part 2](beta-0.9.11/Rebirth-0.9.11-linux.tar.xz.002?raw=1) | `cat Rebirth-0.9.11-linux.tar.xz.* \| tar -xJ`, then run `Rebirth-0.9.11-linux/rebirth` |
 | **iPhone / iPad** | [Rebirth-iOS-project.zip](beta-0.9.11/Rebirth-iOS-project.zip?raw=1) | Easiest: open the browser link in Safari, tap Share, then **Add to Home Screen**. The zip is the Xcode project for a later App Store / TestFlight build. |
